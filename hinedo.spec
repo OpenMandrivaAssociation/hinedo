@@ -9,6 +9,7 @@ Patch0: hinedo-0.4-makefile.patch
 Patch1: hinedo-0.4-str-fmt.patch
 patch2:	hinedo-0.4.nostrip.patch
 URL: https://of.openfoundry.org/projects/814
+BuildRequires:	make
 BuildRequires: pkgconfig(gtk+-2.0) desktop-file-utils
 Requires: mplayer
 Requires: python
