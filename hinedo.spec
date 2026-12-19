@@ -1,7 +1,7 @@
 Name: hinedo
 Summary: Tray applet to listen Hinet radio
 Version: 0.4
-Release: 3
+Release: 4
 License: GPLv2+
 Group: Sound
 Source0: http://of.openfoundry.org/download_path/hinedo/2007.11.18/%name-%version.tar.bz2
@@ -20,9 +20,9 @@ Tray applet to listen Hinet radio.
 
 %prep
 %setup -q -n %{name}-%{version}
-%patch0 -p0
-%patch1 -p0
-%patch2 -p1 -b .nostrip
+%patch 0 -p0
+%patch 1 -p0
+%patch 2 -p1 -b .nostrip
 
 %build
 %make CFLAGS="%optflags" LDFLAGS="%{?ldflags} -lX11"
